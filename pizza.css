@@ -1,0 +1,78 @@
+:root {
+    --rojo-tomate: #e63946;
+    --verde-albahaca: #2a9d8f;
+    --naranja-zanahoria: #f4a261;
+    --gris-suave: #f8f9fa;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--gris-suave);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header h1 {
+    text-align: center;
+    color: var(--rojo-tomate);
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+.recipe-button {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    background: var(--verde-albahaca);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.recipe-button:hover {
+    background: var(--rojo-tomate);
+    transform: scale(1.07);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+.recipe-detail {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.recipe-detail img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.recipe-detail h2 {
+    color: var(--naranja-zanahoria);
+    margin-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.recipe-detail ul, 
+.recipe-detail ol {
+    margin: 15px 0 20px 20px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.recipe-detail p {
+    font-size: 1.1em;
+    color: #555;
+    margin-top: 20px;
+    text-align: center;
+}
